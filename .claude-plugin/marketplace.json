@@ -1,0 +1,7 @@
+{
+  "name": "nexo-mod",
+  "owner": { "name": "gdzzzz31-dev" },
+  "plugins": [
+    { "name": "nexo", "source": "./nexo", "description": "NEXO 2.0: o sistema do Gabriel. Visual preto e verde, falas frias e personalidade no Claude." }
+  ]
+}

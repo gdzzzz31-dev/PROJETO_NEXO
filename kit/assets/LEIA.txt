@@ -1,0 +1,12 @@
+Coloque aqui as artes do NEXO:
+
+- NEXO_Mascote_v3.png   -> NOVA folha de sprites do NEXO 2.0, PNG transparente, 1536 x 2288 px
+                           (8 colunas x 11 linhas, celulas de 192 x 208 px). Gere com o PROMPT_IMAGEM_V3.md.
+- NEXO_Mascote_v2.png   -> folha antiga (conversa "Criar mascote personalizado" no ChatGPT).
+                           Serve de referencia de grade e ordem dos estados, e de reserva ate a v3 existir.
+- nexo-all-states.gif   -> previa de todos os estados (v2)
+- waving.gif            -> previa do aceno (v2)
+- (opcional) imagens de referencia: "consciencia mecanica em verde", "androide mecanico de armadura negra",
+  "imperador mecanico de olhos verdes"
+
+Mantenha os nomes acima: o PROMPT_CLAUDE_CODE.md conta com eles.
